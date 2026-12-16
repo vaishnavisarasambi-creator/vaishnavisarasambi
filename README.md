@@ -23,15 +23,15 @@
 **Programming Languages**
 - 
 ###  Tech Stack & Tools
- <img src="https://skillicons.dev/icons?i=java" height="50"/>  Java
+ <img src="https://skillicons.dev/icons?i=java" height="50"/>   Java
 
 **Frontend Development**
-- <img src="https://skillicons.dev/icons?i=html" height="50"/>  HTML5
--  <img src="https://skillicons.dev/icons?i=css" height="50"/>  CSS3
--  <img src="https://skillicons.dev/icons?i=js" height="50"/>   JavaScript
+- <img src="https://skillicons.dev/icons?i=html" height="50"/>   HTML5
+-  <img src="https://skillicons.dev/icons?i=css" height="50"/>   CSS3
+-  <img src="https://skillicons.dev/icons?i=js" height="50"/>    JavaScript
 
 **Database**
-- <img src="https://skillicons.dev/icons?i=mysql" height="50"/>  MySQL
+- <img src="https://skillicons.dev/icons?i=mysql" height="50"/>   MySQL
 
 **Core Concepts**
 - Object-Oriented Programming (OOP)
@@ -40,9 +40,9 @@
 - Collections Framework (Learning)
 
 **Tools & Platforms**
-- <img src="https://skillicons.dev/icons?i=git" height="50"/>  Git
-- <img src="https://skillicons.dev/icons?i=github" height="50"/>  GitHub
-- <img src="https://skillicons.dev/icons?i=vscode" height="50"/>  Visual Studio Code
-- <img src="https://skillicons.dev/icons?i=eclipse" height="50"/>  Eclipse  
+- <img src="https://skillicons.dev/icons?i=git" height="50"/>   Git
+- <img src="https://skillicons.dev/icons?i=github" height="50"/>   GitHub
+- <img src="https://skillicons.dev/icons?i=vscode" height="50"/>   Visual Studio Code
+- <img src="https://skillicons.dev/icons?i=eclipse" height="50"/>   Eclipse  
 
   
